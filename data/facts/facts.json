@@ -18683,8 +18683,15 @@
     },
     {
       "id": "tanzania-park-fees-transfers-2",
-      "claim": "6. For non-East African adults, the conservation fee for high-tier parks such as Serengeti and Nyerere National Park is US$70 per person per day, while the Ngorongoro Conservation Area (NCAA) fee is US$70.80 per person per day, both valid for the 2023/2024 tariff period.",
+      "claim": "6. For non-East African adults, the conservation fee for high-tier parks such as Serengeti and Nyerere National Park is US$70 per person per day in peak season (US$60 from 15 March to 15 May), while the Ngorongoro Conservation Area (NCAA) fee is US$70.80 per person per day, both valid for the 2023/2024 tariff period. TANAPA states that all its charges are VAT (18%) exclusive, so the Serengeti and Nyerere peak fee comes to US$82.60 per day with VAT.",
       "sources": [
+        {
+          "name": "Tanzania National Parks (TANAPA), Tariffs 1 July 2023 to 30 June 2024",
+          "url": "https://www.tanzaniaparks.go.tz/uploads/en_1688147569_TARIFFS_Design_202324_500c18f965.pdf",
+          "tier": 1,
+          "accessed": "2026-12-07",
+          "quote": "i) Serengeti and Nyerere National Parks a) Of or above the age of 16 years 10,000 70 35 10,000 60 30 [peak season 16th May - 14th March; low season 15th March - 15th May; Non EA Citizen column, US $] ... PLEASE NOTE ... All charges are VAT (18%) exclusive"
+        },
         {
           "name": "Tanzania Tourist Board",
           "url": "https://tatotz.org/tanzania-national-parks-2023-24-fees/",
@@ -18740,7 +18747,9 @@
       "region": "tanzania",
       "added": "2026-06-30",
       "promotedOn": "2026-06-30",
-      "reviewedBy": "Tim Hennig"
+      "reviewedBy": "Tim Hennig",
+      "updatedOn": "2026-12-07",
+      "note": "7 Dec 2026: added the TANAPA tariff PDF as the primary source; it gives the low-season US$60 and says all TANAPA charges are VAT (18%) exclusive. TANAPA has published no tariff newer than 2023/24 (checked 7 Dec 2026). The NCAA tariff page returned HTTP 503 on 7 Dec, so the US$70.80 figure was not re-checked at NCAA. The quotes of the older secondary sources repeat one text and are not verbatim from each page."
     },
     {
       "id": "tanzania-park-fees-transfers-3",
