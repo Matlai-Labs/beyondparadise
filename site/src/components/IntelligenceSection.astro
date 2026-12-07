@@ -7,7 +7,7 @@ const excursionCount = (await getCollection('excursions', ({ data }) => !data.dr
 const allStats = resolvedGroups().flatMap(g => g.stats);
 const pick = (l: string) => allStats.find(x => x.label.startsWith(l))!;
 const previewStats = [
-  ['Whale sharks documented, Mafia Island', pick('Documented individuals, December 2019').display],
+  ['Whale sharks estimated at Mafia Island (8 years of photo-ID)', pick('Estimated sharks using the site').display],
   ['Black rhinos in Kenya (2024)', pick('Black rhinos, Kenya').display],
   ['Mountain gorillas worldwide (2018)', pick('Mountain gorillas').display],
 ];

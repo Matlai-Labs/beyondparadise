@@ -3472,7 +3472,7 @@
     },
     {
       "id": "whale-sharks-mafia-operators-population-1",
-      "claim": "The documented whale shark population at Mafia Island increased from approximately 100 individuals in 2012 to 180 by December 2017, and further to 206 individuals in December 2019.",
+      "claim": "The documented whale shark population at Mafia Island increased from approximately 100 individuals in 2012 to 180 by December 2017. A capture-mark-recapture study of 8 years of photo-identification estimated that a total of 208 whale sharks spent time at Mafia Island over those 8 years, and found a stable population trend (Rohner et al. 2022, Endangered Species Research).",
       "sources": [
         {
           "name": "WWF",
@@ -3485,8 +3485,15 @@
           "name": "Marine Megafauna Foundation",
           "url": "https://marinemegafauna.org/news/tanzania-whale-shark-long-term-population-monitoring",
           "tier": 2,
-          "accessed": "2026-06-28",
-          "quote": "A current population of 206 individuals was recorded in December 2019."
+          "accessed": "2026-12-07",
+          "quote": "In their case study, a small population of whale sharks monitored over 8 years showed a stable trend ... The study estimated a total of 208 whale sharks spent time at Mafia Island over the 8 years."
+        },
+        {
+          "name": "Rohner et al. 2022, The need for long-term population monitoring of the world's largest fish, Endangered Species Research (doi 10.3354/esr01177)",
+          "url": "https://doi.org/10.3354/esr01177",
+          "tier": 1,
+          "accessed": "2026-12-07",
+          "quote": "Three different CMR models were fitted to an 8 yr photo-identification data set to estimate abundance, population trend and demographic parameters. ... showing a stable population trend with high survivorship and limited recruitment."
         }
       ],
       "status": "confirmed",
@@ -3494,7 +3501,9 @@
       "region": "mafia-island",
       "added": "2026-06-28",
       "promotedOn": "2026-06-28",
-      "reviewedBy": "Tim Hennig"
+      "reviewedBy": "Tim Hennig",
+      "updatedOn": "2026-12-07",
+      "note": "7 Dec 2026 (Tim: fix whale sharks to 208): the MMF page cited for 206 in December 2019 no longer says that; it says 208 over 8 years, from the Rohner et al. 2022 study. The WWF page for ~100 and 180 returned 403 on 7 Dec and was not re-checked."
     },
     {
       "id": "whale-sharks-mafia-operators-population-2",

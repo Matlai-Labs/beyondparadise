@@ -63,12 +63,12 @@ export const STAT_GROUPS: StatGroup[] = [
   {
     id: 'whale-sharks',
     heading: 'How many whale sharks visit Mafia Island?',
-    lead: 'The documented Mafia Island whale shark population more than doubled from about 100 in 2012 to 206 by December 2019, and 72% of research trips in the 2012-13 season saw at least one.',
+    lead: 'Researchers estimate that 208 whale sharks spent time at Mafia Island over 8 years of photo-identification, a stable population, and 72% of research trips in the 2012-13 season saw at least one.',
     chartUnit: 'individual whale sharks',
     stats: [
       { label: 'Documented individuals, 2012', display: '~100', context: 'Mafia Island, Tanzania', factId: 'whale-sharks-mafia-operators-population-1', must: '100 individuals in 2012', chart: { from: 100, to: 100 } },
       { label: 'Documented individuals, December 2017', display: '180', context: 'Mafia Island, Tanzania', factId: 'whale-sharks-mafia-operators-population-1', must: '180 by December 2017', chart: { from: 180, to: 180 } },
-      { label: 'Documented individuals, December 2019', display: '206', context: 'Mafia Island, Tanzania', factId: 'whale-sharks-mafia-operators-population-1', must: '206 individuals in December 2019', chart: { from: 206, to: 206 } },
+      { label: 'Estimated sharks using the site, 8 years of photo-ID', display: '208', context: 'Mafia Island, Tanzania; stable population trend (Rohner et al. 2022)', factId: 'whale-sharks-mafia-operators-population-1', must: 'a total of 208 whale sharks', chart: { from: 208, to: 208 } },
       { label: 'Research trips that saw whale sharks', display: '72%', context: '103 trips, October 2012 to March 2013 (average 4.8 sharks per trip)', factId: 'whale-sharks-mafia-operators-probability-2', must: '72% of research trips' },
       { label: 'Average sharks seen per trip', display: '4.7', context: '338 trips, 2012 to 2018 (Marine Megafauna Foundation)', factId: 'whale-sharks-mafia-operators-probability-2', must: '4.7 individual sharks per trip over 338 trips' },
     ],
