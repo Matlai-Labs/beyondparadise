@@ -1,6 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import AnswerBox from '../../components/AnswerBox.astro';
+import { reviewsIndexable } from '../../lib/reviews-indexable.mjs';
+
+// noindex,follow while no review is published; indexable automatically once one exists.
+const indexable = reviewsIndexable();
 
 const schema = {
   '@context': 'https://schema.org',
@@ -15,6 +19,7 @@ const schema = {
   description="Luxury lodge reviews for East Africa, published only after a paid, first-hand stay and a Tim Score. No press trips, no hosted stays."
   permalink="/reviews/"
 >
+  {!indexable && <meta name="robots" content="noindex,follow" slot="head" />}
   <script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />
 
   <div class="rv-page">

@@ -29,6 +29,16 @@ export function check(dist) {
   return errors;
 }
 
+// Non-fatal: returns warnings, never errors. Analytics comes from PUBLIC_GA4_ID / PUBLIC_CF_ANALYTICS_TOKEN (site/.env);
+// with neither set no page measures anything, so say so on every run.
+export function warnings(dist) {
+  let home = '';
+  try { home = fs.readFileSync(path.join(dist, 'index.html'), 'utf8'); } catch { return []; }
+  const hasGa = /googletagmanager\.com\/gtag\/js\?id=G-/i.test(home);
+  const hasCf = /static\.cloudflareinsights\.com\/beacon\.min\.js/i.test(home);
+  return hasGa || hasCf ? [] : ['NO ANALYTICS TAG in dist/index.html: neither PUBLIC_GA4_ID nor PUBLIC_CF_ANALYTICS_TOKEN was set at build time, so no page is measured. The build is not failed; an owner has to supply an ID.'];
+}
+
 function selfTest() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pbg-'));
   const mk = (name, mut) => {
@@ -55,6 +65,12 @@ function selfTest() {
     ['stub with noindex', d => fs.appendFileSync(stub(d), '<meta name="robots" content="noindex">'), false],
   ];
   let bad = 0;
+  const wGood = warnings(mk('warn-none', d => fs.writeFileSync(path.join(d, 'index.html'), '<script src="https://www.googletagmanager.com/gtag/js?id=G-TEST123"></script>')));
+  const wCf = warnings(mk('warn-cf', d => fs.writeFileSync(path.join(d, 'index.html'), '<script src="https://static.cloudflareinsights.com/beacon.min.js"></script>')));
+  const wBad = warnings(mk('warn-missing'));
+  const wOk = wGood.length === 0 && wCf.length === 0 && wBad.length === 1 && check(mk('warn-nonfatal')).length === 0;
+  if (!wOk) bad++;
+  console.log(`  ${wOk ? 'ok  ' : 'FAIL'} self-test: analytics warning fires only when no tag, and never as an error`);
   for (const [name, mut, shouldPass] of cases) {
     const errs = check(mk(name.replace(/\W+/g, '-'), mut));
     const ok = shouldPass ? errs.length === 0 : errs.length > 0;
@@ -71,6 +87,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dist = path.resolve(process.argv[2] ?? path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist'));
   const errs = check(dist);
   errs.forEach(e => console.error('  ERROR ' + e));
+  warnings(dist).forEach(w => console.warn('\n  !!! WARNING (non-fatal) !!! ' + w + '\n'));
   console.log(errs.length ? `post-build-gate: FAIL (${errs.length})` : 'post-build-gate: PASS (verification tags + 7 redirect stubs)');
   process.exit(errs.length ? 1 : 0);
 }

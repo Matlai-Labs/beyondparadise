@@ -8,6 +8,7 @@ import { execSync } from 'child_process';
 // at build time against this project's Astro 4.16.19. Don't `npm update` this
 // package without retesting a full build.
 import sitemap from '@astrojs/sitemap';
+import { reviewsIndexable } from './src/lib/reviews-indexable.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -52,6 +53,8 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   integrations: [sitemap({
+    // /reviews/ stays out of the sitemap until the first review exists (it is noindex until then)
+    filter: (page) => reviewsIndexable(__dirname) || new URL(page).pathname !== '/reviews/',
     serialize(item) {
       const d = lastmodByUrl.get(item.url);
       if (d) item.lastmod = new Date(d + 'T00:00:00Z').toISOString();
