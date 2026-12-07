@@ -82,7 +82,7 @@ export const STAT_GROUPS: StatGroup[] = [
       { label: 'Leopards, Serengeti ecosystem', display: '~1,000', context: 'Estimate', factId: 'african-leopard-serengeti-population-1', must: 'approximately 1,000' },
       { label: 'Elephants, Nyerere-Selous-Mikumi ecosystem', display: '20,006 ± 1,793', context: '2022 aerial census', factId: 'walking-safari-regulations-population-2', must: '20,006 ± 1,793' },
       { label: 'Black rhinos, Kenya', display: '1,059', context: 'By 2024', factId: 'black-rhino-east-africa-population-2', must: '1,059 individuals by 2024' },
-      { label: 'Black rhinos, all of Africa', display: '6,487', context: 'End of 2022 (up 4.2% from 2021)', factId: 'black-rhino-east-africa-population-1', must: '6,487' },
+      { label: 'Black rhinos, all of Africa', display: '6,788', context: 'End of 2024 (up 5.2% from 2023)', factId: 'black-rhino-east-africa-population-1', must: '6,788' },
       { label: 'Mountain gorillas, worldwide', display: '1,063', context: '2018 census, most recent comprehensive survey', factId: 'rwanda-gorilla-population', must: '1,063 individuals' },
       { label: 'African wild dogs, worldwide', display: '~6,600 adults', context: '39 subpopulations, 2020 assessment', factId: 'african-wild-dog-selous-population-2', must: '6,600 adults' },
       { label: 'Zanzibar red colobus, Unguja Island', display: '5,862', context: '342 groups, Oryx, December 2017', factId: 'zanzibar-red-colobus-population-1', must: '5,862 individuals' },

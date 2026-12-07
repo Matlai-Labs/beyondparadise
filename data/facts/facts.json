@@ -12205,28 +12205,21 @@
     },
     {
       "id": "black-rhino-east-africa-population-1",
-      "claim": "The African black rhino population increased by 4.2% from 2021 to 2022, reaching an estimated 6,487 individuals across the continent by the end of 2022.",
+      "claim": "The African black rhino population rose by 5.2% from 2023 to 2024, to an estimated 6,788 individuals across the continent at the end of 2024 (IUCN SSC African and Asian Rhino Specialist Groups and TRAFFIC, report for CITES CoP20, August 2025).",
       "sources": [
         {
           "name": "IUCN",
-          "url": "https://iucn.org/press-release/202309/african-rhino-numbers-are-increasing-despite-poaching",
+          "url": "https://iucn.org/press-release/202508/poaching-african-rhinos-down-drought-and-other-threats-drive-losses-globally",
           "tier": null,
-          "accessed": "2026-06-30",
-          "quote": "African authorities estimated 6,487 black rhinos across the continent at the end of 2022, a 4.2% increase from 2021, as reported by IUCN in September 2023."
-        },
-        {
-          "name": "Helping Rhinos",
-          "url": "https://helpingrhinos.org/the-black-rhino-the-past-the-present-and-the-future/",
-          "tier": null,
-          "accessed": "2026-06-30",
-          "quote": "The African Rhino Specialist Group (AfRSG) of the IUCN’s Species Survival Commission (SSC) reported approximately 6,487 individuals in Africa at the start of 2023."
+          "accessed": "2026-12-07",
+          "quote": "By the end of 2024, reported estimates recorded 22,540 rhinos in Africa. ... This included 6,788 black rhinos (Diceros bicornis) ... Black rhino numbers increased by 5.2% since 2023"
         },
         {
           "name": "Save the Rhino International",
           "url": "https://www.savetherhino.org/rhino-info/population-figures/",
           "tier": null,
-          "accessed": "2026-06-30",
-          "quote": "The African Rhino Specialist Group (AfRSG) of the IUCN’s Species Survival Commission (SSC) reported approximately 6,487 individuals in Africa at the start of 2023."
+          "accessed": "2026-12-07",
+          "quote": "Black rhino In-situ population: 6,788 ... as reported in 2025 by the IUCN SSC African and Asian Rhino Specialist Groups"
         }
       ],
       "status": "confirmed",
@@ -12234,7 +12227,9 @@
       "region": "kenya",
       "added": "2026-06-30",
       "promotedOn": "2026-06-30",
-      "reviewedBy": "Tim Hennig"
+      "reviewedBy": "Tim Hennig",
+      "updatedOn": "2026-12-07",
+      "note": "7 Dec 2026: replaced the end-2022 figure (6,487, IUCN Sep 2023) with the end-2024 figure from the IUCN Aug 2025 release. Save the Rhino reproduces the IUCN figure (not an independent count)."
     },
     {
       "id": "black-rhino-east-africa-population-2",
