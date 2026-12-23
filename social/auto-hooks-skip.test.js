@@ -49,7 +49,7 @@ test('shownEntry agrees with the entry buildItems shows, over generated groups',
   for (let k = 0; k < 200; k++) {
     const n = 1 + Math.floor(rnd() * 4); const hooks = [];
     for (let j = 0; j < n; j++) hooks.push(entry(1, { hook: `H${k}_${j}`, ...(rnd() < 0.4 ? APP : {}), ...(rnd() < 0.3 ? { skipped: SK } : {}), ...(rnd() < 0.2 ? { claimsSha256: 'b'.repeat(64) } : {}) }));
-    const r = await buildItems({ readHooks: () => ({ ok: true, hooks }), loadPool: () => ({ ok: true, ideas: [idea(1)], sourceNames: {} }), readManifest: () => ({ clips: [] }), libraryDir: '/x', info: () => null, secret: 's', evaluate: async (i, { hook }) => ({ ok: true, draft: { hook, caption: 'c' } }) });
+    const r = await buildItems({ now: new Date('2026-11-17T09:00:00Z'), readHooks: () => ({ ok: true, hooks }), loadPool: () => ({ ok: true, ideas: [idea(1)], sourceNames: {} }), readManifest: () => ({ clips: [] }), libraryDir: '/x', info: () => null, secret: 's', evaluate: async (i, { hook }) => ({ ok: true, draft: { hook, caption: 'c' } }) });
     const approved = hooks.find((e) => e.approvedBy && !e.skipped && e.claimsSha256 === claimsSha256(idea(1)));
     const expected = (approved || hooks[hooks.length - 1]).hook; // an independent statement of the rule
     assert.equal(r.items[0].title, expected); assert.equal(shownEntry(hooks, idea(1)).entry.hook, expected);
