@@ -14,7 +14,7 @@
   --teal-l:     #4AABB8;
   --cream:      #F5F0E8;
   --cream-65:   rgba(245,240,232,0.65);
-  --cream-38:   rgba(245,240,232,0.38);
+  --cream-38:   rgba(245,240,232,0.62); /* name kept; 0.38 gave 3.3:1, below the 4.5:1 that small text needs */
   --cream-20:   rgba(245,240,232,0.20);
   --glass:      rgba(255,255,255,0.06);
   --glass-h:    rgba(255,255,255,0.10);
