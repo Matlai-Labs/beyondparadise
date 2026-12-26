@@ -9,11 +9,11 @@ iucn_status: "EN"
 region: "Mafia Island, Tanzania"
 best_months: [10, 11, 12, 1, 2]
 hero_image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=1440&q=80&auto=format"
-hero_alt: "Whale shark swimming in blue water — Mafia Island Marine Park, Tanzania"
+hero_alt: "Whale shark swimming in blue water"
 author: "tim"
 last_updated: "2026-12-26"
 draft: false
-answer: "Whale sharks aggregate around Mafia Island, Tanzania from October to February, with peak sightings in November through January. The Marine Megafauna Foundation has photo-identified about 208 individual whale sharks off Tanzania over eight years of monitoring, with the population trend described as stable. Swimming is permitted under regulation: no touching, no flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator; ask them for the current code of conduct. Mafia Island is the single best whale shark destination in East Africa."
+answer: "Whale sharks aggregate around Mafia Island, Tanzania from October to February, with peak sightings in November through January. The Marine Megafauna Foundation has photo-identified about 208 individual whale sharks off Tanzania over eight years of monitoring, with the population trend described as stable. Swimming follows a code of conduct: no touching, no flash photography, and limits on group size and boat approach; ask your operator for the current version. Mafia Island is the single best whale shark destination in East Africa."
 faq:
   - q: "When is whale shark season at Mafia Island?"
     a: "October to February, with peak in November–January. The aggregation coincides with seasonal upwellings and plankton blooms in the Mafia Channel. Outside this window, whale shark sightings drop significantly — do not visit Mafia specifically for whale sharks outside October–February."
@@ -22,7 +22,7 @@ faq:
   - q: "Can you scuba dive with whale sharks at Mafia Island?"
     a: "Whale shark encounters at Mafia are conducted by snorkelling only, not scuba. The sharks feed near the surface and the encounters are typically with animals actively feeding — snorkelling allows you to stay near the surface with them. Mafia also has excellent reef scuba diving (separate from whale shark trips)."
   - q: "What are the ethics rules for swimming with whale sharks?"
-    a: "No touching and no flash photography; swimming rules (group size, boat approach distance) are set by the marine park and your registered operator; ask them for the current code of conduct. These rules are set by Tanzania's Marine Parks and Reserves Unit (MPRU). Not all operators enforce them equally — this is the most important factor in choosing an operator."
+    a: "No touching and no flash photography; swimming rules (group size, boat approach distance) are part of your operator's code of conduct; ask them for the current version. Not all operators enforce them equally — this is the most important factor in choosing an operator."
   - q: "How do I get to Mafia Island from Zanzibar?"
     a: "Fly from Zanzibar (ZNZ) to Mafia (MFA) via Dar es Salaam with Coastal Aviation or Auric Air — approximately 1–1.5 hours including the Dar connection. Direct charter from Zanzibar is possible (~45 min). No regular ferry service from Zanzibar. Budget 1 full day for travel in each direction."
   - q: "Is Mafia Island suitable for non-swimmers?"
@@ -64,24 +64,24 @@ What I have not told you yet: the water will often be green with plankton bloom.
 
 ## How to choose an ethical operator
 
-This is the most important decision you make for a whale shark trip. Not all operators at Mafia follow the MPRU guidelines, and the difference in animal welfare and experience quality between a compliant and non-compliant operator is significant.
+This is the most important decision you make for a whale shark trip. Not all operators at Mafia follow the code of conduct, and the difference in animal welfare and experience quality between a compliant and non-compliant operator is significant.
 
 **Signs of a compliant operator:**
-- MPRU registration confirmed before you book (ask for the permit number)
-- Group sizes that follow the marine park rules — ask what the limit is and whether it is kept
+- The code of conduct explained before you book (ask to see it)
+- Group sizes that follow the code of conduct — ask what the limit is and whether it is kept
 - Guide enters water first and positions the group before the shark arrives
 - Engine cut when close to the animal
 - Briefing before the water that includes the distance rules and no-touch policy
 - Guide in the water actively managing distance during the encounter
 
 **Red flags:**
-- More swimmers per shark than the park's group-size rule allows
+- More swimmers per shark than the code of conduct allows
 - Boats revving engines to keep pace alongside a swimming shark
 - No pre-water briefing on ethics rules
 - Guide not in the water during the encounter
 - Multiple boats converging on a single animal
 
-Beyond Paradise Adventures will publish a verified operator directory when Tim has personally assessed Mafia Island operators. Until then: ask for the MPRU registration number, ask how many swimmers per shark they allow, and ask whether the guide enters the water. The answers will tell you what you need to know.
+Beyond Paradise Adventures will publish a verified operator directory when Tim has personally assessed Mafia Island operators. Until then: ask to see their code of conduct, ask how many swimmers per shark they allow, and ask whether the guide enters the water. The answers will tell you what you need to know.
 
 ## Getting to Mafia Island
 
@@ -91,7 +91,7 @@ Beyond Paradise Adventures will publish a verified operator directory when Tim h
 
 **Planning note:** Mafia is a small island with limited accommodation. Book flights and lodge together — availability is constrained in peak season (November–January). I recommend 2 nights minimum (for two whale shark sessions) and 3 nights for a better chance of good conditions on at least one day.
 
-**Once you land:** the airport sits near Kilindoni, and the whale sharks gather right there, in Kilindoni Bay on the island's southwest coast; the operator Kitu Kiblu launches its trips from the beach at Kilindoni. Many lodges and the main diving base are in Utende on Chole Bay, about 15km away, so from there allow roughly half an hour by road. We've broken that down separately for [whale shark snorkelling from Kilindoni](/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/) and for [scuba diving Mafia Marine Park from Kilindoni](/excursions/mafia-marine-park-diving-from-kilindoni-airport/), including current park-fee figures. For the wider planning picture — seasons, entry requirements, and the marine park fee structure in one place — see the [Mafia Island travel guide](/east-africa/mafia-island/).
+**Once you land:** the airport sits near Kilindoni, and the whale sharks gather right there, in Kilindoni Bay on the island's southwest coast; the operator Kitu Kiblu launches its trips from the beach at Kilindoni. Many lodges and the main diving base are in Utende on Chole Bay, about 15km away, so from there allow roughly half an hour by road. We've broken that down separately for [whale shark snorkelling from Kilindoni](/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/) and for [scuba diving Mafia Marine Park from Kilindoni](/excursions/mafia-marine-park-diving-from-kilindoni-airport/). For the wider planning picture — seasons, entry requirements, and the marine park fee structure in one place — see the [Mafia Island travel guide](/east-africa/mafia-island/).
 
 ## Mafia as a diving destination (beyond whale sharks)
 
@@ -113,9 +113,9 @@ If your itinerary also includes a Tanzania safari, note that whale shark season 
 
 Whale sharks are classified as Endangered (EN) on the IUCN Red List. The global population is declining, primarily due to vessel strikes (particularly in Asian shipping lanes), fisheries bycatch, and plastic ingestion.
 
-Tanzania's whale shark population at Mafia benefits from marine park protection and the growing body of citizen science data via Sharkbook.ai. Every photograph submitted to Sharkbook contributes to the long-term monitoring of individual shark movements and population trends. Your guide will encourage you to submit photos after your encounter.
+The sharks' core range at Mafia lies outside the Mafia Island Marine Park boundary ([Rohner et al. 2020](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00423/full)). Citizen science data via Sharkbook.ai keeps growing. Every photograph submitted to Sharkbook contributes to the long-term monitoring of individual shark movements and population trends. Your guide will encourage you to submit photos after your encounter.
 
-The ethical arguments for wildlife tourism with whale sharks — when properly conducted — are strong: the economic value of a living shark to local communities is substantially higher than the value of a dead one to a fishing boat. Mafia's marine park fees and tourism income fund the protection that makes the aggregation sustainable. This is the argument the Marine Megafauna Foundation makes, backed by data from communities around verified aggregation sites globally.
+The ethical arguments for wildlife tourism with whale sharks — when properly conducted — are strong: the economic value of a living shark to local communities is substantially higher than the value of a dead one to a fishing boat. This is the argument the Marine Megafauna Foundation makes, backed by data from communities around verified aggregation sites globally.
 
 The counterargument is that poorly conducted tourism causes measurable behavioural disturbance. The research on this is evolving. The current consensus: regulated encounter tourism causes significantly less harm than the alternatives (shark finning, bycatch, habitat degradation). The non-negotiable is that regulations must be enforced.
 

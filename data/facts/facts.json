@@ -26803,6 +26803,72 @@
       "status": "confirmed",
       "added": "2026-12-26",
       "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "whale-shark-mafia-park-boundary",
+      "topic": "whale-sharks",
+      "region": "mafia-island",
+      "claim": "The core home range of Mafia's tagged whale sharks in Kilindoni Bay lies outside the Mafia Island Marine Park boundary; only the south-west part of the study area is inside the park.",
+      "sources": [
+        {
+          "name": "Rohner et al. 2020, Frontiers in Marine Science",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00423/full",
+          "tier": 1,
+          "accessed": "2026-12-26",
+          "quote": "None of the whale shark core home range fell within the current Mafia Island Marine Park boundary"
+        },
+        {
+          "name": "Rohner et al. 2020, Frontiers in Marine Science",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00423/full",
+          "tier": 1,
+          "accessed": "2026-12-26",
+          "quote": "Stations in the south-west of the bay were the least visited, yet this is the only part of our study area that is encompassed within the boundary of Mafia Island Marine Park."
+        },
+        {
+          "name": "WWF Mafia Island whale shark study 2012-13",
+          "url": "https://wwfeu.awsassets.panda.org/downloads/wwf_mafiawhaleshark_2012_13_final_report.pdf",
+          "tier": 2,
+          "accessed": "2026-12-26",
+          "quote": "Most previous observations of whale sharks have taken place outside the marine park, in Kilindoni Bay"
+        }
+      ],
+      "status": "confirmed",
+      "added": "2026-12-26",
+      "lastChecked": "2026-12-26",
+      "note": "Both studies are by the same research group (Rohner, Pierce and colleagues). No source found that states whether whale shark trips from Kilindoni pay the park fee."
+    },
+    {
+      "id": "whale-shark-mafia-code-of-conduct",
+      "topic": "whale-sharks",
+      "region": "mafia-island",
+      "claim": "Swimming with whale sharks at Mafia follows a code of conduct; no source found names an authority that sets or enforces binding rules in Kilindoni Bay.",
+      "sources": [
+        {
+          "name": "Marine Megafauna Foundation",
+          "url": "https://marinemegafauna.org/news/mafia-island-whale-sharks-2025-season",
+          "tier": 2,
+          "accessed": "2026-12-26",
+          "quote": "The code of conduct recommends no more than 10 snorkelers with a whale shark at once."
+        },
+        {
+          "name": "Rohner & Pierce, Mafia Island Whale Shark Research 2018",
+          "url": "https://www.ecoshambakilolelodge.com/wp-content/uploads/2019/03/Whale-Shark-Report-2018.pdf",
+          "tier": 2,
+          "accessed": "2026-12-26",
+          "quote": "Crowding is increasingly happening at Mafia in the absence of regulations for boat operators."
+        },
+        {
+          "name": "Rohner et al. 2020, Frontiers in Marine Science",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00423/full",
+          "tier": 1,
+          "accessed": "2026-12-26",
+          "quote": "We thus recommend the implementation of clear regulations for all boat operators."
+        }
+      ],
+      "status": "confirmed",
+      "added": "2026-12-26",
+      "lastChecked": "2026-12-26",
+      "note": "All three sources involve Marine Megafauna Foundation researchers. Legal position may have changed since 2020."
     }
   ],
   "updated": "2026-12-26"

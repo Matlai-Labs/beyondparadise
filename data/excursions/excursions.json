@@ -190,10 +190,11 @@
       "intro_fact_ids": [
         "whale-shark-mafia-season",
         "whale-shark-swim-rules-mafia",
+        "whale-shark-mafia-code-of-conduct",
         "whale-sharks-mafia-operators-probability-1",
         "whale-shark-mafia-location"
       ],
-      "intro_text": "Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. The sharks gather in the shallow water of Kilindoni Bay, off the island's southwest coast, not in Chole Bay. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct.",
+      "intro_text": "Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. The sharks gather in the shallow water of Kilindoni Bay, off the island's southwest coast, not in Chole Bay. Operators report an 80-90% sighting success rate during peak season. Swimming follows a code of conduct: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are part of your operator’s code of conduct — ask them for the current version.",
       "related_links": [
         {
           "href": "/wildlife/whale-sharks-mafia-island/",
@@ -215,11 +216,9 @@
           ],
           "transfer_text": "Whale sharks at Mafia gather in Kilindoni Bay, on the west side of the island, and the operator Kitu Kiblu launches its trips from the beach at Kilindoni, a few minutes from the airport. If you are staying in Utende on Chole Bay, about 15 kilometres away, allow roughly half an hour by road to reach Kilindoni, and ask your operator or lodge about pick-up.",
           "character_fact_ids": [
-            "mafia-marine-park-fee",
-            "marine-park-fees-tanzania-transfers-2",
-            "marine-park-fees-tanzania-transfers-3"
+            "whale-shark-mafia-park-boundary"
           ],
-          "character_text": "Mafia Island Marine Park charges a daily per-person conservation fee (children aged under 15 pay half) — sources differ on the exact amount, so confirm the current rate with the park or your operator. Check with your operator whether any separate permit applies. Confirm the current rate before booking, since park fees change.",
+          "character_text": "The sharks’ main area lies outside Mafia Island Marine Park, so ask your operator whether a park fee applies to your trip and whether it is in the price. Check too whether any separate permit applies.",
           "extra_note": null,
           "seo_title": "Whale Shark Snorkelling, Kilindoni Bay, Mafia Island",
           "seo_description": "Mafia's whale sharks gather in Kilindoni Bay on the west coast, not Chole Bay. Where trips launch and how to get there from Utende."
@@ -245,7 +244,7 @@
       "related_links": [
         {
           "href": "/wildlife/whale-sharks-mafia-island/",
-          "label": "Whale sharks at Mafia Island (the same marine park, different season focus)"
+          "label": "Whale sharks at Mafia Island (a different season focus)"
         },
         {
           "href": "/east-africa/mafia-island/",

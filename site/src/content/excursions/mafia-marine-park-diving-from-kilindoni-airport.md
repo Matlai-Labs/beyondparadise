@@ -57,5 +57,5 @@ Mafia Island Marine Park charges a daily per-person conservation fee (children a
 
 ## Plan the rest of your trip
 
-- [Whale sharks at Mafia Island (the same marine park, different season focus)](/wildlife/whale-sharks-mafia-island/)
+- [Whale sharks at Mafia Island (a different season focus)](/wildlife/whale-sharks-mafia-island/)
 - [Mafia Island travel guide — season, fees, entry requirements](/east-africa/mafia-island/)
