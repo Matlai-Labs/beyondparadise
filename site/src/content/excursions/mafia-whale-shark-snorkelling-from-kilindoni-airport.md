@@ -1,30 +1,31 @@
 ---
-title: "Whale Shark Snorkelling, Chole Bay, from Kilindoni Airport"
-description: "Whale shark snorkelling in Chole Bay: 30 minutes by road (15 km) from Kilindoni airport to Utende, plus how the marine park fee works."
+title: "Whale Shark Snorkelling, Kilindoni Bay, Mafia Island"
+description: "Mafia's whale sharks gather in Kilindoni Bay on the west coast, not Chole Bay. Where trips launch and how to get there from Utende."
 permalink: "/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/"
 tour_id: "mafia-whale-shark-snorkelling"
-tour_name: "Whale Shark Snorkelling in Chole Bay"
+tour_name: "Whale Shark Snorkelling in Kilindoni Bay"
 pickup_area_id: "kilindoni-airport"
 pickup_area_name: "Kilindoni (Mafia Island Airport)"
 destination_id: "mafia-island"
 region: "Mafia Island, Tanzania"
 hero_image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=1440&q=80&auto=format"
-hero_alt: "Whale Shark Snorkelling in Chole Bay — Kilindoni (Mafia Island Airport), Mafia Island, Tanzania"
+hero_alt: "Whale Shark Snorkelling in Kilindoni Bay — Kilindoni (Mafia Island Airport), Mafia Island, Tanzania"
 author: "tim"
 last_updated: "2026-09-23"
 draft: false
-answer: "Whale Shark Snorkelling in Chole Bay from Kilindoni (Mafia Island Airport): ~30min by road (15km) from Kilindoni to Utende, Chole Bay. Mafia Island Marine Park charges a daily per-person conservation fee (children aged under 15 pay half) — sources differ on the exact amount, so confirm the current rate with the park or your operator."
+answer: "Whale Shark Snorkelling in Kilindoni Bay from Kilindoni (Mafia Island Airport): a few minutes to Kitu Kiblu’s launch beach at Kilindoni; the sharks are in Kilindoni Bay. Mafia Island Marine Park charges a daily per-person conservation fee (children aged under 15 pay half) — sources differ on the exact amount, so confirm the current rate with the park or your operator."
 faq:
-  - q: "How do I get to Whale Shark Snorkelling in Chole Bay from Kilindoni (Mafia Island Airport)?"
-    a: "Mafia Island's airport is near Kilindoni, but most luxury lodges and the primary diving base sit in Utende on Chole Bay, about 15 kilometres away — transfers are usually arranged by the lodge or by taxi and take roughly half an hour."
+  - q: "How do I get to Whale Shark Snorkelling in Kilindoni Bay from Kilindoni (Mafia Island Airport)?"
+    a: "Whale sharks at Mafia gather in Kilindoni Bay, on the west side of the island, and the operator Kitu Kiblu launches its trips from the beach at Kilindoni, a few minutes from the airport. If you are staying in Utende on Chole Bay, about 15 kilometres away, allow roughly half an hour by road to reach Kilindoni, and ask your operator or lodge about pick-up."
   - q: "What's Kilindoni (Mafia Island Airport) like, and does this pairing make sense?"
     a: "Mafia Island Marine Park charges a daily per-person conservation fee (children aged under 15 pay half) — sources differ on the exact amount, so confirm the current rate with the park or your operator. Check with your operator whether any separate permit applies. Confirm the current rate before booking, since park fees change."
-  - q: "What exactly is Whale Shark Snorkelling in Chole Bay?"
-    a: "Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct."
+  - q: "What exactly is Whale Shark Snorkelling in Kilindoni Bay?"
+    a: "Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. The sharks gather in the shallow water of Kilindoni Bay, off the island's southwest coast, not in Chole Bay. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct."
 fact_ids:
   - "whale-shark-mafia-season"
   - "whale-shark-swim-rules-mafia"
   - "whale-sharks-mafia-operators-probability-1"
+  - "whale-shark-mafia-location"
   - "mafia-island-getting-there-transfers-2"
   - "mafia-marine-park-fee"
   - "marine-park-fees-tanzania-transfers-2"
@@ -32,24 +33,24 @@ fact_ids:
 sibling_area_ids: []
 ---
 
-<!-- SOURCE FACTS: whale-shark-mafia-season, whale-shark-swim-rules-mafia, whale-sharks-mafia-operators-probability-1, mafia-island-getting-there-transfers-2, mafia-marine-park-fee, marine-park-fees-tanzania-transfers-2, marine-park-fees-tanzania-transfers-3 — see data/excursions/excursions.json. Do not edit this file by hand; regenerate via pipeline/seo/generate-excursion-pages.js. -->
+<!-- SOURCE FACTS: whale-shark-mafia-season, whale-shark-swim-rules-mafia, whale-sharks-mafia-operators-probability-1, whale-shark-mafia-location, mafia-island-getting-there-transfers-2, mafia-marine-park-fee, marine-park-fees-tanzania-transfers-2, marine-park-fees-tanzania-transfers-3 — see data/excursions/excursions.json. Do not edit this file by hand; regenerate via pipeline/seo/generate-excursion-pages.js. -->
 
 ## Quick facts
 
 | | |
 |---|---|
 | Pickup area | Kilindoni (Mafia Island Airport) |
-| Experience | Whale Shark Snorkelling in Chole Bay |
+| Experience | Whale Shark Snorkelling in Kilindoni Bay |
 | Region | Mafia Island, Tanzania |
-| Transfer | ~30min by road (15km) from Kilindoni to Utende, Chole Bay |
+| Transfer | a few minutes to Kitu Kiblu’s launch beach at Kilindoni; the sharks are in Kilindoni Bay |
 
-## What Whale Shark Snorkelling in Chole Bay actually is
+## What Whale Shark Snorkelling in Kilindoni Bay actually is
 
-Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct.
+Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. The sharks gather in the shallow water of Kilindoni Bay, off the island's southwest coast, not in Chole Bay. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct.
 
 ## Getting there from Kilindoni (Mafia Island Airport)
 
-Mafia Island's airport is near Kilindoni, but most luxury lodges and the primary diving base sit in Utende on Chole Bay, about 15 kilometres away — transfers are usually arranged by the lodge or by taxi and take roughly half an hour.
+Whale sharks at Mafia gather in Kilindoni Bay, on the west side of the island, and the operator Kitu Kiblu launches its trips from the beach at Kilindoni, a few minutes from the airport. If you are staying in Utende on Chole Bay, about 15 kilometres away, allow roughly half an hour by road to reach Kilindoni, and ask your operator or lodge about pick-up.
 
 ## What Kilindoni (Mafia Island Airport) brings to this trip
 

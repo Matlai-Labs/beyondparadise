@@ -26764,7 +26764,46 @@
       "lastChecked": "2026-10-08",
       "volatile": true,
       "note": "Secondary sources only; the NIC page fetched did not state premium or validity. Do not publish as fact until the gazette text or an official NIC/TIRA page shows it."
+    },
+    {
+      "id": "whale-shark-mafia-location",
+      "topic": "whale-sharks",
+      "region": "mafia-island",
+      "claim": "Whale sharks at Mafia Island gather in Kilindoni Bay, off the island's southwest coast (not in Chole Bay); the operator Kitu Kiblu launches its whale shark trips from the beach at Kilindoni.",
+      "sources": [
+        {
+          "name": "Rohner et al. 2020, Frontiers in Marine Science",
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00423/full",
+          "tier": 1,
+          "accessed": "2026-12-26",
+          "quote": "Kilindoni Bay lies off the inshore western side of Mafia Island, ~20 km east of the Rufiji River Delta"
+        },
+        {
+          "name": "Marine Megafauna Foundation",
+          "url": "https://marinemegafauna.org/news/mafia-island-whale-sharks-2025-season",
+          "tier": 2,
+          "accessed": "2026-12-26",
+          "quote": "The sharks gather in the shallow waters of Kilindoni Bay, off the island’s southwest coast"
+        },
+        {
+          "name": "Chole Mjini Treehouses (Chole Island lodge, sister of Kitu Kiblu)",
+          "url": "https://www.cholemjini.com/swim-dive-snorkel-with-whale-sharks/",
+          "tier": 5,
+          "accessed": "2026-12-26",
+          "quote": "Our whale shark trips are run by Kitu Kiblu, Chole Mjini’s sister lodge on the beach at Kilindoni, just minutes from Mafia Airport, where every trip sets out."
+        },
+        {
+          "name": "Dive Mafia",
+          "url": "https://www.divemafia.ch/whale-sharks/",
+          "tier": 5,
+          "accessed": "2026-12-26",
+          "quote": "The encounter trips are launched from the KituKiblu Beach Lodge, Kilindoni, Mafia Island."
+        }
+      ],
+      "status": "confirmed",
+      "added": "2026-12-26",
+      "lastChecked": "2026-12-26"
     }
   ],
-  "updated": "2026-10-08"
+  "updated": "2026-12-26"
 }

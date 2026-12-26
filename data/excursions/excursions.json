@@ -180,7 +180,7 @@
     },
     {
       "id": "mafia-whale-shark-snorkelling",
-      "name": "Whale Shark Snorkelling in Chole Bay",
+      "name": "Whale Shark Snorkelling in Kilindoni Bay",
       "destination_id": "mafia-island",
       "region": "Mafia Island, Tanzania",
       "key_experience_slugs": [
@@ -190,9 +190,10 @@
       "intro_fact_ids": [
         "whale-shark-mafia-season",
         "whale-shark-swim-rules-mafia",
-        "whale-sharks-mafia-operators-probability-1"
+        "whale-sharks-mafia-operators-probability-1",
+        "whale-shark-mafia-location"
       ],
-      "intro_text": "Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct.",
+      "intro_text": "Whale sharks aggregate around Mafia Island from October to February, with peak sightings November to January — one of the largest documented aggregations in the Indian Ocean. The sharks gather in the shallow water of Kilindoni Bay, off the island's southwest coast, not in Chole Bay. Operators report an 80-90% sighting success rate during peak season. Swimming is regulated: no touching and no underwater flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator — ask them for the current code of conduct.",
       "related_links": [
         {
           "href": "/wildlife/whale-sharks-mafia-island/",
@@ -207,11 +208,12 @@
         {
           "area_id": "kilindoni-airport",
           "area_name": "Kilindoni (Mafia Island Airport)",
-          "transfer_short": "~30min by road (15km) from Kilindoni to Utende, Chole Bay",
+          "transfer_short": "a few minutes to Kitu Kiblu’s launch beach at Kilindoni; the sharks are in Kilindoni Bay",
           "transfer_fact_ids": [
+            "whale-shark-mafia-location",
             "mafia-island-getting-there-transfers-2"
           ],
-          "transfer_text": "Mafia Island's airport is near Kilindoni, but most luxury lodges and the primary diving base sit in Utende on Chole Bay, about 15 kilometres away — transfers are usually arranged by the lodge or by taxi and take roughly half an hour.",
+          "transfer_text": "Whale sharks at Mafia gather in Kilindoni Bay, on the west side of the island, and the operator Kitu Kiblu launches its trips from the beach at Kilindoni, a few minutes from the airport. If you are staying in Utende on Chole Bay, about 15 kilometres away, allow roughly half an hour by road to reach Kilindoni, and ask your operator or lodge about pick-up.",
           "character_fact_ids": [
             "mafia-marine-park-fee",
             "marine-park-fees-tanzania-transfers-2",
@@ -219,8 +221,8 @@
           ],
           "character_text": "Mafia Island Marine Park charges a daily per-person conservation fee (children aged under 15 pay half) — sources differ on the exact amount, so confirm the current rate with the park or your operator. Check with your operator whether any separate permit applies. Confirm the current rate before booking, since park fees change.",
           "extra_note": null,
-          "seo_title": "Whale Shark Snorkelling, Chole Bay, from Kilindoni Airport",
-          "seo_description": "Whale shark snorkelling in Chole Bay: 30 minutes by road (15 km) from Kilindoni airport to Utende, plus how the marine park fee works."
+          "seo_title": "Whale Shark Snorkelling, Kilindoni Bay, Mafia Island",
+          "seo_description": "Mafia's whale sharks gather in Kilindoni Bay on the west coast, not Chole Bay. Where trips launch and how to get there from Utende."
         }
       ]
     },
@@ -332,7 +334,7 @@
     },
     {
       "tour_or_area": "Fishing village visit (Mafia Island) from Kilindoni",
-      "reason": "No fact in facts.json describes this experience beyond the general Utende/Chole Bay transfer already used for the whale-shark and diving pages — generating it would duplicate that transfer paragraph with no other unique material, failing the uniqueness bar."
+      "reason": "No fact in facts.json describes this experience beyond the general Utende/Chole Bay transfer already used for the diving page — generating it would duplicate that transfer paragraph with no other unique material, failing the uniqueness bar."
     },
     {
       "tour_or_area": "Any tour page with a schema.org Offer (bookable price) for the excursion itself",

@@ -11,7 +11,7 @@ best_months: [10, 11, 12, 1, 2]
 hero_image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=1440&q=80&auto=format"
 hero_alt: "Whale shark swimming in blue water — Mafia Island Marine Park, Tanzania"
 author: "tim"
-last_updated: "2026-06-27"
+last_updated: "2026-12-26"
 draft: false
 answer: "Whale sharks aggregate around Mafia Island, Tanzania from October to February, with peak sightings in November through January. The Marine Megafauna Foundation has photo-identified about 208 individual whale sharks off Tanzania over eight years of monitoring, with the population trend described as stable. Swimming is permitted under regulation: no touching, no flash photography, and swimming rules (group size, boat approach distance) are set by the marine park and your registered operator; ask them for the current code of conduct. Mafia Island is the single best whale shark destination in East Africa."
 faq:
@@ -91,7 +91,7 @@ Beyond Paradise Adventures will publish a verified operator directory when Tim h
 
 **Planning note:** Mafia is a small island with limited accommodation. Book flights and lodge together — availability is constrained in peak season (November–January). I recommend 2 nights minimum (for two whale shark sessions) and 3 nights for a better chance of good conditions on at least one day.
 
-**Once you land:** the airport sits near Kilindoni, but most lodges and the dive/whale-shark base are in Utende on Chole Bay, about 15km away (roughly half an hour by road). We've broken that specific local transfer down separately for [whale shark snorkelling from Kilindoni](/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/) and for [scuba diving Mafia Marine Park from Kilindoni](/excursions/mafia-marine-park-diving-from-kilindoni-airport/), including current park-fee figures. For the wider planning picture — seasons, entry requirements, and the marine park fee structure in one place — see the [Mafia Island travel guide](/east-africa/mafia-island/).
+**Once you land:** the airport sits near Kilindoni, and the whale sharks gather right there, in Kilindoni Bay on the island's southwest coast; the operator Kitu Kiblu launches its trips from the beach at Kilindoni. Many lodges and the main diving base are in Utende on Chole Bay, about 15km away, so from there allow roughly half an hour by road. We've broken that down separately for [whale shark snorkelling from Kilindoni](/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/) and for [scuba diving Mafia Marine Park from Kilindoni](/excursions/mafia-marine-park-diving-from-kilindoni-airport/), including current park-fee figures. For the wider planning picture — seasons, entry requirements, and the marine park fee structure in one place — see the [Mafia Island travel guide](/east-africa/mafia-island/).
 
 ## Mafia as a diving destination (beyond whale sharks)
 

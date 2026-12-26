@@ -9,14 +9,14 @@ best_months: [10, 11, 12, 1, 2, 3]
 hero_image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=1440&q=80&auto=format"
 hero_alt: "Coral reef and clear blue water off Mafia Island, Tanzania"
 author: "tim"
-last_updated: "2026-09-23"
+last_updated: "2026-12-26"
 draft: false
 answer: "Mafia Island, Tanzania's least-developed marine destination, is best visited October through March, when whale sharks aggregate in the Mafia Channel. The Marine Megafauna Foundation has photo-identified about 208 individual whale sharks off Tanzania over eight years of monitoring, and the population trend is described as stable. There's no ferry: fly in on a 30–50 minute domestic hop from Dar es Salaam. The marine park charges a daily per-person conservation fee — sources differ on the exact amount, so confirm it with the park or your operator."
 faq:
   - q: "When is the best time to visit Mafia Island?"
     a: "October through March is the marine window — calm seas, 15–25m visibility, water around 29°C from November to March, and it's also whale shark season. Peak whale shark sightings run November through January, though scientific monitoring has recorded sharks as early as October and as late as February. April and May (the masika long rains) are the months to avoid; some lodges close entirely."
   - q: "How do I get to Mafia Island?"
-    a: "By air only — there's no regular ferry service. Coastal Aviation, Auric Air and Flightlink fly daily from Dar es Salaam's Julius Nyerere International Airport (DAR) to Mafia (MFA, also called Kilindoni Airport), a roughly 30–50 minute hop that typically costs around $150 one-way if booked ahead. From Kilindoni, most lodges and the main dive/whale-shark base sit in Utende on Chole Bay, about 15km away — a further half-hour by road or lodge transfer."
+    a: "By air only — there's no regular ferry service. Coastal Aviation, Auric Air and Flightlink fly daily from Dar es Salaam's Julius Nyerere International Airport (DAR) to Mafia (MFA, also called Kilindoni Airport), a roughly 30–50 minute hop that typically costs around $150 one-way if booked ahead. From Kilindoni, most lodges and the main dive base sit in Utende on Chole Bay, about 15km away — a further half-hour by road or lodge transfer. The whale sharks gather on the Kilindoni side, in Kilindoni Bay, not in Chole Bay."
   - q: "What does the Mafia Marine Park entry fee actually cover?"
     a: "Mafia Island Marine Park (MIMP), gazetted in April 1995 and governed by Tanzania's Marine Parks and Reserves Unit (MPRU), charges a daily per-person conservation fee (children aged under 15 pay half) — sources differ on the exact amount, so confirm the current rate with the park or your operator. Check with your operator whether any separate permit applies to your whale shark trip or dive."
   - q: "How reliable are whale shark sightings?"
@@ -50,7 +50,7 @@ The dry season, June through October, brings the calmest seas and clearest skies
 
 There's no ferry service to Mafia Island — flying is the only practical option. Coastal Aviation, Auric Air and Flightlink run daily scheduled flights from Dar es Salaam's Julius Nyerere International Airport (DAR) to Mafia (MFA, also known as Kilindoni Airport), a roughly 30–50 minute hop, typically priced around $150 one-way if booked in advance.
 
-Once you land, the airport sits near Kilindoni, but most lodges and the primary diving and whale-shark base are in Utende on Chole Bay, about 15km away — usually a lodge-arranged transfer or taxi, taking roughly half an hour. We've broken that specific local transfer down separately for [whale shark snorkelling from Kilindoni](/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/) and for [scuba diving Mafia Marine Park from Kilindoni](/excursions/mafia-marine-park-diving-from-kilindoni-airport/), including current park-fee figures.
+Once you land, the airport sits near Kilindoni, but most lodges and the primary diving base are in Utende on Chole Bay, about 15km away — usually a lodge-arranged transfer or taxi, taking roughly half an hour. The whale sharks are not in Chole Bay: they gather in Kilindoni Bay, off the southwest coast by Kilindoni town. We've broken both down separately for [whale shark snorkelling from Kilindoni](/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/) and for [scuba diving Mafia Marine Park from Kilindoni](/excursions/mafia-marine-park-diving-from-kilindoni-airport/), including current park-fee figures.
 
 ## The whale sharks, and how the numbers work
 
