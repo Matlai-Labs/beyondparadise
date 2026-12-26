@@ -1,0 +1,66 @@
+{
+  "_about": "Marker coordinates for ExcursionsMap.astro, copied from Wikidata property P625. labelDx/labelDy move labels only. Approximate, not for navigation.",
+  "accessed": "2026-12-26",
+  "points": [
+    {
+      "id": "mnemba",
+      "label": "Mnemba snorkelling",
+      "place": "Mnemba Island",
+      "href": "/excursions/mnemba-atoll-snorkeling-from-kendwa-or-stone-town/",
+      "wikidata": "Q24061",
+      "lat": -5.820556,
+      "lon": 39.383889,
+      "labelDx": 10,
+      "labelDy": -6,
+      "labelAnchor": "start"
+    },
+    {
+      "id": "spice",
+      "label": "Spice farm day",
+      "place": "Stone Town",
+      "href": "/excursions/stone-town-spice-farm-day-trip-from-zanzibar-beaches/",
+      "wikidata": "Q844417",
+      "lat": -6.164944,
+      "lon": 39.198789,
+      "labelDx": -11,
+      "labelDy": 0,
+      "labelAnchor": "end"
+    },
+    {
+      "id": "safari-blue",
+      "label": "Safari Blue",
+      "place": "Fumba, the boat start",
+      "href": "/excursions/safari-blue-menai-bay-from-stone-town-airport/",
+      "wikidata": "Q15221194",
+      "lat": -6.316667,
+      "lon": 39.283333,
+      "labelDx": -10,
+      "labelDy": 24,
+      "labelAnchor": "end"
+    },
+    {
+      "id": "whale-shark",
+      "label": "Whale sharks",
+      "place": "Kilindoni, for Kilindoni Bay",
+      "href": "/excursions/mafia-whale-shark-snorkelling-from-kilindoni-airport/",
+      "wikidata": "Q3366013",
+      "lat": -7.916667,
+      "lon": 39.65,
+      "labelDx": -11,
+      "labelDy": -20,
+      "labelAnchor": "end"
+    },
+    {
+      "id": "diving",
+      "label": "Diving",
+      "place": "Chole Island, for Chole Bay",
+      "href": "/excursions/mafia-marine-park-diving-from-kilindoni-airport/",
+      "wikidata": "Q49635146",
+      "lat": -7.97798,
+      "lon": 39.76154,
+      "labelDx": 4,
+      "labelDy": 36,
+      "labelAnchor": "middle"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+---
+// Static map of the five excursions: inline SVG, no script, no external request.
+// Outline: scripts/make-excursion-map-outline.mjs. Coordinates and label offsets: data/excursion-map.json.
+import outline from '../data/excursion-map-outline.json';
+import map from '../data/excursion-map.json';
+
+const { width, height, box } = outline;
+const points = map.points.map((p) => {
+  const x = +(((p.lon - box.west) / (box.east - box.west)) * width).toFixed(1);
+  const y = +(((box.north - p.lat) / (box.north - box.south)) * height).toFixed(1);
+  return { ...p, x, y, tx: x + p.labelDx, ty: y + p.labelDy };
+});
+---
+<figure class="xmap">
+  <div class="xmap__body">
+    <svg viewBox={`0 0 ${width} ${height}`} role="group" aria-label="Map of Zanzibar, Mafia Island and the Tanzanian coast with the five excursions">
+      <rect class="xmap__sea" width={width} height={height} />
+      <path class="xmap__land" d={outline.path} />
+      <g class="xmap__names" aria-hidden="true">
+        <text x="232" y="132">Zanzibar</text>
+        <text x="296" y="496">Mafia</text>
+        <text x="14" y="330">Mainland</text>
+        <text x="14" y="348">Tanzania</text>
+      </g>
+      {points.map((p) => (
+        <a href={p.href} aria-label={`${p.label}: ${p.place}`}>
+          {Math.abs(p.labelDy) > 12 && <line class="xmap__leader" x1={p.x} y1={p.y} x2={p.tx} y2={p.labelDy > 0 ? p.ty - 13 : p.ty + 4} />}
+          <circle class="xmap__hit" cx={p.x} cy={p.y} r="14" />
+          <circle class="xmap__dot" cx={p.x} cy={p.y} r="5" />
+          <text class="xmap__label" x={p.tx} y={p.ty + 4} text-anchor={p.labelAnchor}>{p.label}</text>
+        </a>
+      ))}
+    </svg>
+    <ul class="xmap__list">
+      {points.map((p) => (
+        <li><a href={p.href}>{p.label}</a><span>{p.place}</span></li>
+      ))}
+    </ul>
+  </div>
+  <figcaption>Positions are approximate and not for navigation. Coastline: Natural Earth.</figcaption>
+</figure>
+
+<style>
+.xmap { margin: 0 0 56px; }
+.xmap__body { display: flex; flex-wrap: wrap; gap: 24px 32px; align-items: flex-start; }
+.xmap svg { display: block; flex: 0 1 400px; width: 100%; height: auto; border: 1px solid var(--glass-b); border-radius: var(--r-card); overflow: hidden; }
+.xmap__sea { fill: var(--s1); }
+.xmap__land { fill: var(--s2); stroke: var(--teal-l); stroke-width: 1; stroke-linejoin: round; }
+.xmap__names text { fill: var(--cream-38); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; }
+.xmap__hit { fill: transparent; stroke: transparent; stroke-width: 2; }
+.xmap__dot { fill: var(--gold); stroke: var(--base); stroke-width: 1.5; }
+.xmap__leader { stroke: var(--gold); stroke-width: 1; }
+.xmap__label { fill: var(--cream); font-size: 14px; paint-order: stroke; stroke: var(--base); stroke-width: 4px; stroke-linejoin: round; }
+.xmap a:hover .xmap__dot { fill: var(--gold-l); }
+.xmap a:hover .xmap__label, .xmap a:focus-visible .xmap__label { fill: var(--gold-l); text-decoration: underline; }
+.xmap a:focus { outline: none; }
+.xmap a:focus-visible .xmap__hit { stroke: var(--gold-l); }
+.xmap__list { list-style: none; flex: 1 1 220px; }
+.xmap__list li { padding: 10px 0; border-bottom: 1px solid var(--glass-b); }
+.xmap__list a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(201,169,110,0.4); }
+.xmap__list span { display: block; color: var(--cream-65); font-size: 14px; }
+.xmap figcaption { color: var(--cream-38); font-size: 12px; margin-top: 12px; }
+</style>

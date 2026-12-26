@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import ExcursionsMap from '../../components/ExcursionsMap.astro';
 
 const pages = await getCollection('excursions', ({ data }) => !data.draft);
 
@@ -30,6 +31,8 @@ for (const p of pages) {
       for your start point, we say so rather than guess. We do not sell these tours.
     </p>
 
+    <ExcursionsMap />
+
     {tourOrder.map(tourId => (
       <section class="excursions-hub__tour">
         <h2>{byTour[tourId].tour_name}</h2>
@@ -55,7 +58,7 @@ for (const p of pages) {
 </Base>
 
 <style>
-.excursions-hub { padding: 96px 0 96px; max-width: 800px; }
+.excursions-hub { padding-top: 96px; padding-bottom: 96px; max-width: 800px; }
 .excursions-hub__intro { color: var(--cream-65); line-height: 1.8; font-size: 16px; margin: 20px 0 48px; }
 .excursions-hub__tour { margin-bottom: 40px; }
 .excursions-hub__tour h2 {
